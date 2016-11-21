@@ -1,6 +1,6 @@
 Welcome to the pugcatch wiki! DRAFT
 
-Gameplay
+## Gameplay
 The player controls a pug, square, or object on a bordered plane. As it moves forward, it leaves a trail behind, resembling a moving snake. In some games, the end of the trail is in a fixed position, so the pug continually gets longer as it moves. In another common scheme, the snake has a specific length, so there is a moving tail a fixed number of units away from the head. The player loses when the snake runs into the screen border, a trail, or another obstacle.
 
 The snake concept comes in two major variants:
