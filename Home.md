@@ -9,4 +9,4 @@ The player controls a pug, square, or object on a bordered plane. As it moves fo
 
 ## Sound
 
-## PLAY
+## Play
